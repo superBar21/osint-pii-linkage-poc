@@ -1,0 +1,507 @@
+[
+  {
+    "account_id": "microblog_P015",
+    "platform": "microblog",
+    "username": "citra_nugroho53",
+    "bio": "Catatan harian seputar desain UI/UX dan tipografi minimalis. Domisili Bandung.",
+    "city": "Bandung",
+    "website": "",
+    "email": "",
+    "tags": [
+      "uiux",
+      "design"
+    ],
+    "public_pii": {
+      "city": "Bandung"
+    }
+  },
+  {
+    "account_id": "microblog_P009",
+    "platform": "microblog",
+    "username": "hendra_maharani",
+    "bio": "Berbasis di Depok. Fokus pada pengembangan backend Python & Linux. Aktif di Lab Rekayasa Sistem Dummy.",
+    "city": "Depok",
+    "website": "https://hendramaharani.example.test",
+    "email": "",
+    "tags": [
+      "python",
+      "linux"
+    ],
+    "public_pii": {
+      "city": "Depok"
+    }
+  },
+  {
+    "account_id": "microblog_P030",
+    "platform": "microblog",
+    "username": "neon_kestrel353",
+    "bio": "Akun arsip bacaan dan catatan singkat pribadi.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {}
+  },
+  {
+    "account_id": "microblog_P014",
+    "platform": "microblog",
+    "username": "bayu_wibowo39",
+    "bio": "Catatan harian seputar otomasi IoT dan robotika hobi. Domisili Malang.",
+    "city": "Malang",
+    "website": "",
+    "email": "",
+    "tags": [
+      "iot",
+      "robotics"
+    ],
+    "public_pii": {
+      "city": "Malang"
+    }
+  },
+  {
+    "account_id": "microblog_P020",
+    "platform": "microblog",
+    "username": "bagas_utami84",
+    "bio": "Catatan harian seputar fotografi jalanan & kopi manual brew. Domisili Depok.",
+    "city": "Depok",
+    "website": "",
+    "email": "",
+    "tags": [
+      "streetphoto",
+      "kopi"
+    ],
+    "public_pii": {
+      "city": "Depok"
+    }
+  },
+  {
+    "account_id": "microblog_P026",
+    "platform": "microblog",
+    "username": "delta_cipher434",
+    "bio": "Akun arsip bacaan dan catatan singkat pribadi.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {}
+  },
+  {
+    "account_id": "microblog_P013",
+    "platform": "microblog",
+    "username": "nadia_wibowo69",
+    "bio": "Catatan harian seputar desain UI/UX dan tipografi minimalis. Domisili Bekasi.",
+    "city": "Bekasi",
+    "website": "",
+    "email": "",
+    "tags": [
+      "uiux",
+      "design"
+    ],
+    "public_pii": {
+      "city": "Bekasi"
+    }
+  },
+  {
+    "account_id": "microblog_P027",
+    "platform": "microblog",
+    "username": "delta_cipher807",
+    "bio": "Akun arsip bacaan dan catatan singkat pribadi.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {}
+  },
+  {
+    "account_id": "microblog_DECOY_017",
+    "platform": "microblog",
+    "username": "hendra_pratama7",
+    "bio": "Pengguna biasa dari Bandung, tertarik membaca artikel otomasi IoT dan robotika hobi.",
+    "city": "Bandung",
+    "website": "https://decoy17.invalid",
+    "email": "user17@decoy.invalid",
+    "tags": [
+      "iot"
+    ],
+    "public_pii": {
+      "city": "Bandung"
+    }
+  },
+  {
+    "account_id": "microblog_P017",
+    "platform": "microblog",
+    "username": "bagas_saputra25",
+    "bio": "Catatan harian seputar analisis data publik dan visualisasi. Domisili Depok.",
+    "city": "Depok",
+    "website": "",
+    "email": "",
+    "tags": [
+      "dataviz",
+      "analytics"
+    ],
+    "public_pii": {
+      "city": "Depok"
+    }
+  },
+  {
+    "account_id": "microblog_P018",
+    "platform": "microblog",
+    "username": "ilham_maharani15",
+    "bio": "Catatan harian seputar pengembangan backend Python & Linux. Domisili Semarang.",
+    "city": "Semarang",
+    "website": "",
+    "email": "",
+    "tags": [
+      "python",
+      "linux"
+    ],
+    "public_pii": {
+      "city": "Semarang"
+    }
+  },
+  {
+    "account_id": "microblog_DECOY_005",
+    "platform": "microblog",
+    "username": "bagas_anindya1",
+    "bio": "Pengguna biasa dari Bekasi, tertarik membaca artikel lari jarak jauh dan bersepeda akhir pekan.",
+    "city": "Bekasi",
+    "website": "https://decoy5.invalid",
+    "email": "user5@decoy.invalid",
+    "tags": [
+      "running"
+    ],
+    "public_pii": {
+      "city": "Bekasi"
+    }
+  },
+  {
+    "account_id": "microblog_P010",
+    "platform": "microblog",
+    "username": "kevin_setiawan",
+    "bio": "Berbasis di Surabaya. Fokus pada lari jarak jauh dan bersepeda akhir pekan. Aktif di PT Nusantara Digital Sintetis.",
+    "city": "Surabaya",
+    "website": "https://kevinsetiawan.example.test",
+    "email": "",
+    "tags": [
+      "running",
+      "cycling"
+    ],
+    "public_pii": {
+      "city": "Surabaya"
+    }
+  },
+  {
+    "account_id": "microblog_P024",
+    "platform": "microblog",
+    "username": "jejak_pasir462",
+    "bio": "Akun arsip bacaan dan catatan singkat pribadi.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {}
+  },
+  {
+    "account_id": "microblog_P011",
+    "platform": "microblog",
+    "username": "intan_setiawan45",
+    "bio": "Catatan harian seputar lari jarak jauh dan bersepeda akhir pekan. Domisili Malang.",
+    "city": "Malang",
+    "website": "",
+    "email": "",
+    "tags": [
+      "running",
+      "cycling"
+    ],
+    "public_pii": {
+      "city": "Malang"
+    }
+  },
+  {
+    "account_id": "microblog_P016",
+    "platform": "microblog",
+    "username": "rafi_lestari55",
+    "bio": "Catatan harian seputar fotografi jalanan & kopi manual brew. Domisili Semarang.",
+    "city": "Semarang",
+    "website": "",
+    "email": "",
+    "tags": [
+      "streetphoto",
+      "kopi"
+    ],
+    "public_pii": {
+      "city": "Semarang"
+    }
+  },
+  {
+    "account_id": "microblog_P019",
+    "platform": "microblog",
+    "username": "dimas_cahyani51",
+    "bio": "Catatan harian seputar lari jarak jauh dan bersepeda akhir pekan. Domisili Jakarta.",
+    "city": "Jakarta",
+    "website": "",
+    "email": "",
+    "tags": [
+      "running",
+      "cycling"
+    ],
+    "public_pii": {
+      "city": "Jakarta"
+    }
+  },
+  {
+    "account_id": "microblog_P022",
+    "platform": "microblog",
+    "username": "teka_teki422",
+    "bio": "Akun arsip bacaan dan catatan singkat pribadi.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {}
+  },
+  {
+    "account_id": "microblog_P005",
+    "platform": "microblog",
+    "username": "hendra_permata",
+    "bio": "Berbasis di Jakarta. Fokus pada pengembangan backend Python & Linux. Aktif di PT Nusantara Digital Sintetis.",
+    "city": "Jakarta",
+    "website": "https://hendrapermata.example.test",
+    "email": "",
+    "tags": [
+      "python",
+      "linux"
+    ],
+    "public_pii": {
+      "city": "Jakarta"
+    }
+  },
+  {
+    "account_id": "microblog_P023",
+    "platform": "microblog",
+    "username": "gelombang_pantai571",
+    "bio": "Akun arsip bacaan dan catatan singkat pribadi.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {}
+  },
+  {
+    "account_id": "microblog_P007",
+    "platform": "microblog",
+    "username": "intan_maulana",
+    "bio": "Berbasis di Semarang. Fokus pada analisis data publik dan visualisasi. Aktif di PT Nusantara Digital Sintetis.",
+    "city": "Semarang",
+    "website": "https://intanmaulana.example.test",
+    "email": "",
+    "tags": [
+      "dataviz",
+      "analytics"
+    ],
+    "public_pii": {
+      "city": "Semarang"
+    }
+  },
+  {
+    "account_id": "microblog_P029",
+    "platform": "microblog",
+    "username": "daun_gugur870",
+    "bio": "Akun arsip bacaan dan catatan singkat pribadi.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {}
+  },
+  {
+    "account_id": "microblog_P001",
+    "platform": "microblog",
+    "username": "hendra_kusuma",
+    "bio": "Berbasis di Bekasi. Fokus pada otomasi IoT dan robotika hobi. Aktif di PT Nusantara Digital Sintetis.",
+    "city": "Bekasi",
+    "website": "https://hendrakusuma.example.test",
+    "email": "",
+    "tags": [
+      "iot",
+      "robotics"
+    ],
+    "public_pii": {
+      "city": "Bekasi"
+    }
+  },
+  {
+    "account_id": "microblog_DECOY_009",
+    "platform": "microblog",
+    "username": "bagas_cahyani9",
+    "bio": "Pengguna biasa dari Depok, tertarik membaca artikel lari jarak jauh dan bersepeda akhir pekan.",
+    "city": "Depok",
+    "website": "https://decoy9.invalid",
+    "email": "user9@decoy.invalid",
+    "tags": [
+      "running"
+    ],
+    "public_pii": {
+      "city": "Depok"
+    }
+  },
+  {
+    "account_id": "microblog_P028",
+    "platform": "microblog",
+    "username": "serigala_kota582",
+    "bio": "Akun arsip bacaan dan catatan singkat pribadi.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {}
+  },
+  {
+    "account_id": "microblog_P025",
+    "platform": "microblog",
+    "username": "teka_teki698",
+    "bio": "Akun arsip bacaan dan catatan singkat pribadi.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {}
+  },
+  {
+    "account_id": "microblog_P003",
+    "platform": "microblog",
+    "username": "putri_wibowo",
+    "bio": "Berbasis di Malang. Fokus pada pengembangan backend Python & Linux. Aktif di Koperasi Inovasi Awan Lokal.",
+    "city": "Malang",
+    "website": "https://putriwibowo.example.test",
+    "email": "",
+    "tags": [
+      "python",
+      "linux"
+    ],
+    "public_pii": {
+      "city": "Malang"
+    }
+  },
+  {
+    "account_id": "microblog_P021",
+    "platform": "microblog",
+    "username": "silent_orbit382",
+    "bio": "Akun arsip bacaan dan catatan singkat pribadi.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {}
+  },
+  {
+    "account_id": "microblog_P008",
+    "platform": "microblog",
+    "username": "fajar_santoso",
+    "bio": "Berbasis di Yogyakarta. Fokus pada desain UI/UX dan tipografi minimalis. Aktif di Studio Kode Merah Putih.",
+    "city": "Yogyakarta",
+    "website": "https://fajarsantoso.example.test",
+    "email": "",
+    "tags": [
+      "uiux",
+      "design"
+    ],
+    "public_pii": {
+      "city": "Yogyakarta"
+    }
+  },
+  {
+    "account_id": "microblog_P012",
+    "platform": "microblog",
+    "username": "tiara_hidayat15",
+    "bio": "Catatan harian seputar fotografi jalanan & kopi manual brew. Domisili Surabaya.",
+    "city": "Surabaya",
+    "website": "",
+    "email": "",
+    "tags": [
+      "streetphoto",
+      "kopi"
+    ],
+    "public_pii": {
+      "city": "Surabaya"
+    }
+  },
+  {
+    "account_id": "microblog_DECOY_013",
+    "platform": "microblog",
+    "username": "zahra_maulana8",
+    "bio": "Pengguna biasa dari Depok, tertarik membaca artikel pengembangan backend Python & Linux.",
+    "city": "Depok",
+    "website": "https://decoy13.invalid",
+    "email": "user13@decoy.invalid",
+    "tags": [
+      "python"
+    ],
+    "public_pii": {
+      "city": "Depok"
+    }
+  },
+  {
+    "account_id": "microblog_P004",
+    "platform": "microblog",
+    "username": "reza_lestari",
+    "bio": "Berbasis di Bekasi. Fokus pada lari jarak jauh dan bersepeda akhir pekan. Aktif di PT Nusantara Digital Sintetis.",
+    "city": "Bekasi",
+    "website": "https://rezalestari.example.test",
+    "email": "",
+    "tags": [
+      "running",
+      "cycling"
+    ],
+    "public_pii": {
+      "city": "Bekasi"
+    }
+  },
+  {
+    "account_id": "microblog_P002",
+    "platform": "microblog",
+    "username": "dimas_fauzan",
+    "bio": "Berbasis di Depok. Fokus pada otomasi IoT dan robotika hobi. Aktif di PT Nusantara Digital Sintetis.",
+    "city": "Depok",
+    "website": "https://dimasfauzan.example.test",
+    "email": "",
+    "tags": [
+      "iot",
+      "robotics"
+    ],
+    "public_pii": {
+      "city": "Depok"
+    }
+  },
+  {
+    "account_id": "microblog_DECOY_001",
+    "platform": "microblog",
+    "username": "hendra_cahyani3",
+    "bio": "Pengguna biasa dari Jakarta, tertarik membaca artikel pengembangan backend Python & Linux.",
+    "city": "Jakarta",
+    "website": "https://decoy1.invalid",
+    "email": "user1@decoy.invalid",
+    "tags": [
+      "python"
+    ],
+    "public_pii": {
+      "city": "Jakarta"
+    }
+  },
+  {
+    "account_id": "microblog_P006",
+    "platform": "microblog",
+    "username": "zahra_ramadhan",
+    "bio": "Berbasis di Surabaya. Fokus pada lari jarak jauh dan bersepeda akhir pekan. Aktif di Institut Teknologi Fiktif Barat.",
+    "city": "Surabaya",
+    "website": "https://zahraramadhan.example.test",
+    "email": "",
+    "tags": [
+      "running",
+      "cycling"
+    ],
+    "public_pii": {
+      "city": "Surabaya"
+    }
+  }
+]

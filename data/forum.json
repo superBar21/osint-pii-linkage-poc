@@ -1,0 +1,507 @@
+[
+  {
+    "account_id": "forum_P005",
+    "platform": "forum",
+    "username": "hendra_permata",
+    "bio": "Anggota komunitas pengembangan backend Python & Linux dari Jakarta. Bekerja di PT Nusantara Digital Sintetis.",
+    "city": "Jakarta",
+    "website": "",
+    "email": "hendra.permata58@mail.example.test",
+    "tags": [
+      "python",
+      "linux"
+    ],
+    "public_pii": {
+      "contact_email": "hendra.permata58@mail.example.test"
+    }
+  },
+  {
+    "account_id": "forum_P028",
+    "platform": "forum",
+    "username": "pixel_nomad619",
+    "bio": "Hanya pembaca pasif yang sesekali ikut berdiskusi.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {}
+  },
+  {
+    "account_id": "forum_P013",
+    "platform": "forum",
+    "username": "nadiawibo_bks",
+    "bio": "Suka diskusi topik desain UI/UX dan tipografi minimalis, sering nongkrong di Bekasi.",
+    "city": "Bekasi",
+    "website": "",
+    "email": "nadia.wibowo69@mail.example.test",
+    "tags": [
+      "uiux",
+      "design"
+    ],
+    "public_pii": {
+      "contact_email": "nadia.wibowo69@mail.example.test"
+    }
+  },
+  {
+    "account_id": "forum_P022",
+    "platform": "forum",
+    "username": "jamur_hutan723",
+    "bio": "Hanya pembaca pasif yang sesekali ikut berdiskusi.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {}
+  },
+  {
+    "account_id": "forum_P017",
+    "platform": "forum",
+    "username": "bagassapu_dpk",
+    "bio": "Suka diskusi topik analisis data publik dan visualisasi, sering nongkrong di Depok.",
+    "city": "Depok",
+    "website": "",
+    "email": "bagas.saputra25@mail.example.test",
+    "tags": [
+      "dataviz",
+      "analytics"
+    ],
+    "public_pii": {
+      "contact_email": "bagas.saputra25@mail.example.test"
+    }
+  },
+  {
+    "account_id": "forum_DECOY_010",
+    "platform": "forum",
+    "username": "hendra_saputra4",
+    "bio": "Pengguna biasa dari Yogyakarta, tertarik membaca artikel musik indie dan produksi audio rumahan.",
+    "city": "Yogyakarta",
+    "website": "https://decoy10.invalid",
+    "email": "user10@decoy.invalid",
+    "tags": [
+      "indiemusic"
+    ],
+    "public_pii": {
+      "city": "Yogyakarta"
+    }
+  },
+  {
+    "account_id": "forum_P024",
+    "platform": "forum",
+    "username": "kertas_kosong701",
+    "bio": "Hanya pembaca pasif yang sesekali ikut berdiskusi.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {}
+  },
+  {
+    "account_id": "forum_P029",
+    "platform": "forum",
+    "username": "serigala_kota662",
+    "bio": "Hanya pembaca pasif yang sesekali ikut berdiskusi.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {}
+  },
+  {
+    "account_id": "forum_P001",
+    "platform": "forum",
+    "username": "hendra_kusuma",
+    "bio": "Anggota komunitas otomasi IoT dan robotika hobi dari Bekasi. Bekerja di PT Nusantara Digital Sintetis.",
+    "city": "Bekasi",
+    "website": "",
+    "email": "hendra.kusuma22@mail.example.test",
+    "tags": [
+      "iot",
+      "robotics"
+    ],
+    "public_pii": {
+      "contact_email": "hendra.kusuma22@mail.example.test"
+    }
+  },
+  {
+    "account_id": "forum_P016",
+    "platform": "forum",
+    "username": "rafilest_smg",
+    "bio": "Suka diskusi topik fotografi jalanan & kopi manual brew, sering nongkrong di Semarang.",
+    "city": "Semarang",
+    "website": "",
+    "email": "rafi.lestari55@mail.example.test",
+    "tags": [
+      "streetphoto",
+      "kopi"
+    ],
+    "public_pii": {
+      "contact_email": "rafi.lestari55@mail.example.test"
+    }
+  },
+  {
+    "account_id": "forum_P015",
+    "platform": "forum",
+    "username": "citranugr_bdg",
+    "bio": "Suka diskusi topik desain UI/UX dan tipografi minimalis, sering nongkrong di Bandung.",
+    "city": "Bandung",
+    "website": "",
+    "email": "citra.nugroho53@mail.example.test",
+    "tags": [
+      "uiux",
+      "design"
+    ],
+    "public_pii": {
+      "contact_email": "citra.nugroho53@mail.example.test"
+    }
+  },
+  {
+    "account_id": "forum_P009",
+    "platform": "forum",
+    "username": "hendra_maharani",
+    "bio": "Anggota komunitas pengembangan backend Python & Linux dari Depok. Bekerja di Lab Rekayasa Sistem Dummy.",
+    "city": "Depok",
+    "website": "",
+    "email": "hendra.maharani31@mail.example.test",
+    "tags": [
+      "python",
+      "linux"
+    ],
+    "public_pii": {
+      "contact_email": "hendra.maharani31@mail.example.test"
+    }
+  },
+  {
+    "account_id": "forum_P018",
+    "platform": "forum",
+    "username": "ilhammaha_smg",
+    "bio": "Suka diskusi topik pengembangan backend Python & Linux, sering nongkrong di Semarang.",
+    "city": "Semarang",
+    "website": "",
+    "email": "ilham.maharani15@mail.example.test",
+    "tags": [
+      "python",
+      "linux"
+    ],
+    "public_pii": {
+      "contact_email": "ilham.maharani15@mail.example.test"
+    }
+  },
+  {
+    "account_id": "forum_P006",
+    "platform": "forum",
+    "username": "zahra_ramadhan",
+    "bio": "Anggota komunitas lari jarak jauh dan bersepeda akhir pekan dari Surabaya. Bekerja di Institut Teknologi Fiktif Barat.",
+    "city": "Surabaya",
+    "website": "",
+    "email": "zahra.ramadhan16@mail.example.test",
+    "tags": [
+      "running",
+      "cycling"
+    ],
+    "public_pii": {
+      "contact_email": "zahra.ramadhan16@mail.example.test"
+    }
+  },
+  {
+    "account_id": "forum_P011",
+    "platform": "forum",
+    "username": "intanseti_mlg",
+    "bio": "Suka diskusi topik lari jarak jauh dan bersepeda akhir pekan, sering nongkrong di Malang.",
+    "city": "Malang",
+    "website": "",
+    "email": "intan.setiawan45@mail.example.test",
+    "tags": [
+      "running",
+      "cycling"
+    ],
+    "public_pii": {
+      "contact_email": "intan.setiawan45@mail.example.test"
+    }
+  },
+  {
+    "account_id": "forum_P014",
+    "platform": "forum",
+    "username": "bayuwibo_mlg",
+    "bio": "Suka diskusi topik otomasi IoT dan robotika hobi, sering nongkrong di Malang.",
+    "city": "Malang",
+    "website": "",
+    "email": "bayu.wibowo39@mail.example.test",
+    "tags": [
+      "iot",
+      "robotics"
+    ],
+    "public_pii": {
+      "contact_email": "bayu.wibowo39@mail.example.test"
+    }
+  },
+  {
+    "account_id": "forum_P012",
+    "platform": "forum",
+    "username": "tiarahida_sby",
+    "bio": "Suka diskusi topik fotografi jalanan & kopi manual brew, sering nongkrong di Surabaya.",
+    "city": "Surabaya",
+    "website": "",
+    "email": "tiara.hidayat15@mail.example.test",
+    "tags": [
+      "streetphoto",
+      "kopi"
+    ],
+    "public_pii": {
+      "contact_email": "tiara.hidayat15@mail.example.test"
+    }
+  },
+  {
+    "account_id": "forum_DECOY_018",
+    "platform": "forum",
+    "username": "dimas_maharani8",
+    "bio": "Pengguna biasa dari Malang, tertarik membaca artikel desain UI/UX dan tipografi minimalis.",
+    "city": "Malang",
+    "website": "https://decoy18.invalid",
+    "email": "user18@decoy.invalid",
+    "tags": [
+      "uiux"
+    ],
+    "public_pii": {
+      "city": "Malang"
+    }
+  },
+  {
+    "account_id": "forum_P027",
+    "platform": "forum",
+    "username": "pixel_nomad445",
+    "bio": "Hanya pembaca pasif yang sesekali ikut berdiskusi.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {}
+  },
+  {
+    "account_id": "forum_DECOY_006",
+    "platform": "forum",
+    "username": "nadia_fauzan7",
+    "bio": "Pengguna biasa dari Yogyakarta, tertarik membaca artikel lari jarak jauh dan bersepeda akhir pekan.",
+    "city": "Yogyakarta",
+    "website": "https://decoy6.invalid",
+    "email": "user6@decoy.invalid",
+    "tags": [
+      "running"
+    ],
+    "public_pii": {
+      "city": "Yogyakarta"
+    }
+  },
+  {
+    "account_id": "forum_DECOY_014",
+    "platform": "forum",
+    "username": "mela_pratama7",
+    "bio": "Pengguna biasa dari Surabaya, tertarik membaca artikel keamanan siber & CTF.",
+    "city": "Surabaya",
+    "website": "https://decoy14.invalid",
+    "email": "user14@decoy.invalid",
+    "tags": [
+      "cybersec"
+    ],
+    "public_pii": {
+      "city": "Surabaya"
+    }
+  },
+  {
+    "account_id": "forum_P010",
+    "platform": "forum",
+    "username": "kevin_setiawan",
+    "bio": "Anggota komunitas lari jarak jauh dan bersepeda akhir pekan dari Surabaya. Bekerja di PT Nusantara Digital Sintetis.",
+    "city": "Surabaya",
+    "website": "",
+    "email": "kevin.setiawan33@mail.example.test",
+    "tags": [
+      "running",
+      "cycling"
+    ],
+    "public_pii": {
+      "contact_email": "kevin.setiawan33@mail.example.test"
+    }
+  },
+  {
+    "account_id": "forum_P004",
+    "platform": "forum",
+    "username": "reza_lestari",
+    "bio": "Anggota komunitas lari jarak jauh dan bersepeda akhir pekan dari Bekasi. Bekerja di PT Nusantara Digital Sintetis.",
+    "city": "Bekasi",
+    "website": "",
+    "email": "reza.lestari25@mail.example.test",
+    "tags": [
+      "running",
+      "cycling"
+    ],
+    "public_pii": {
+      "contact_email": "reza.lestari25@mail.example.test"
+    }
+  },
+  {
+    "account_id": "forum_P008",
+    "platform": "forum",
+    "username": "fajar_santoso",
+    "bio": "Anggota komunitas desain UI/UX dan tipografi minimalis dari Yogyakarta. Bekerja di Studio Kode Merah Putih.",
+    "city": "Yogyakarta",
+    "website": "",
+    "email": "fajar.santoso56@mail.example.test",
+    "tags": [
+      "uiux",
+      "design"
+    ],
+    "public_pii": {
+      "contact_email": "fajar.santoso56@mail.example.test"
+    }
+  },
+  {
+    "account_id": "forum_P021",
+    "platform": "forum",
+    "username": "teka_teki451",
+    "bio": "Hanya pembaca pasif yang sesekali ikut berdiskusi.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {}
+  },
+  {
+    "account_id": "forum_P030",
+    "platform": "forum",
+    "username": "jamur_hutan337",
+    "bio": "Hanya pembaca pasif yang sesekali ikut berdiskusi.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {}
+  },
+  {
+    "account_id": "forum_P019",
+    "platform": "forum",
+    "username": "dimascahy_jkt",
+    "bio": "Suka diskusi topik lari jarak jauh dan bersepeda akhir pekan, sering nongkrong di Jakarta.",
+    "city": "Jakarta",
+    "website": "",
+    "email": "dimas.cahyani51@mail.example.test",
+    "tags": [
+      "running",
+      "cycling"
+    ],
+    "public_pii": {
+      "contact_email": "dimas.cahyani51@mail.example.test"
+    }
+  },
+  {
+    "account_id": "forum_P003",
+    "platform": "forum",
+    "username": "putri_wibowo",
+    "bio": "Anggota komunitas pengembangan backend Python & Linux dari Malang. Bekerja di Koperasi Inovasi Awan Lokal.",
+    "city": "Malang",
+    "website": "",
+    "email": "putri.wibowo31@mail.example.test",
+    "tags": [
+      "python",
+      "linux"
+    ],
+    "public_pii": {
+      "contact_email": "putri.wibowo31@mail.example.test"
+    }
+  },
+  {
+    "account_id": "forum_P007",
+    "platform": "forum",
+    "username": "intan_maulana",
+    "bio": "Anggota komunitas analisis data publik dan visualisasi dari Semarang. Bekerja di PT Nusantara Digital Sintetis.",
+    "city": "Semarang",
+    "website": "",
+    "email": "intan.maulana56@mail.example.test",
+    "tags": [
+      "dataviz",
+      "analytics"
+    ],
+    "public_pii": {
+      "contact_email": "intan.maulana56@mail.example.test"
+    }
+  },
+  {
+    "account_id": "forum_P023",
+    "platform": "forum",
+    "username": "kaktus_kering863",
+    "bio": "Hanya pembaca pasif yang sesekali ikut berdiskusi.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {}
+  },
+  {
+    "account_id": "forum_DECOY_002",
+    "platform": "forum",
+    "username": "hendra_utami3",
+    "bio": "Pengguna biasa dari Yogyakarta, tertarik membaca artikel lari jarak jauh dan bersepeda akhir pekan.",
+    "city": "Yogyakarta",
+    "website": "https://decoy2.invalid",
+    "email": "user2@decoy.invalid",
+    "tags": [
+      "running"
+    ],
+    "public_pii": {
+      "city": "Yogyakarta"
+    }
+  },
+  {
+    "account_id": "forum_P026",
+    "platform": "forum",
+    "username": "daun_gugur917",
+    "bio": "Hanya pembaca pasif yang sesekali ikut berdiskusi.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {}
+  },
+  {
+    "account_id": "forum_P025",
+    "platform": "forum",
+    "username": "kertas_kosong327",
+    "bio": "Hanya pembaca pasif yang sesekali ikut berdiskusi.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {}
+  },
+  {
+    "account_id": "forum_P020",
+    "platform": "forum",
+    "username": "bagasutam_dpk",
+    "bio": "Suka diskusi topik fotografi jalanan & kopi manual brew, sering nongkrong di Depok.",
+    "city": "Depok",
+    "website": "",
+    "email": "bagas.utami84@mail.example.test",
+    "tags": [
+      "streetphoto",
+      "kopi"
+    ],
+    "public_pii": {
+      "contact_email": "bagas.utami84@mail.example.test"
+    }
+  },
+  {
+    "account_id": "forum_P002",
+    "platform": "forum",
+    "username": "dimas_fauzan",
+    "bio": "Anggota komunitas otomasi IoT dan robotika hobi dari Depok. Bekerja di PT Nusantara Digital Sintetis.",
+    "city": "Depok",
+    "website": "",
+    "email": "dimas.fauzan11@mail.example.test",
+    "tags": [
+      "iot",
+      "robotics"
+    ],
+    "public_pii": {
+      "contact_email": "dimas.fauzan11@mail.example.test"
+    }
+  }
+]

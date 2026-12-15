@@ -1,0 +1,537 @@
+[
+  {
+    "account_id": "pro_profile_P029",
+    "platform": "pro_profile",
+    "username": "delta_cipher794",
+    "bio": "Staf teknis di CV Cipta Data Mandiri.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {
+      "full_name": "Rafi Nugroho",
+      "affiliation": "CV Cipta Data Mandiri"
+    }
+  },
+  {
+    "account_id": "pro_profile_P002",
+    "platform": "pro_profile",
+    "username": "dimas_fauzan",
+    "bio": "Profesional di PT Nusantara Digital Sintetis, berdomisili di Depok. Minat: otomasi IoT dan robotika hobi.",
+    "city": "Depok",
+    "website": "",
+    "email": "",
+    "tags": [
+      "iot"
+    ],
+    "public_pii": {
+      "full_name": "Dimas Fauzan",
+      "affiliation": "PT Nusantara Digital Sintetis"
+    }
+  },
+  {
+    "account_id": "pro_profile_P009",
+    "platform": "pro_profile",
+    "username": "hendra_maharani",
+    "bio": "Profesional di Lab Rekayasa Sistem Dummy, berdomisili di Depok. Minat: pengembangan backend Python & Linux.",
+    "city": "Depok",
+    "website": "",
+    "email": "",
+    "tags": [
+      "python"
+    ],
+    "public_pii": {
+      "full_name": "Hendra Maharani",
+      "affiliation": "Lab Rekayasa Sistem Dummy"
+    }
+  },
+  {
+    "account_id": "pro_profile_P011",
+    "platform": "pro_profile",
+    "username": "isetiawan_45",
+    "bio": "Bekerja di Lab Rekayasa Sistem Dummy (Malang). Tertarik pada lari jarak jauh dan bersepeda akhir pekan.",
+    "city": "Malang",
+    "website": "",
+    "email": "",
+    "tags": [
+      "running"
+    ],
+    "public_pii": {
+      "full_name": "Intan Setiawan",
+      "affiliation": "Lab Rekayasa Sistem Dummy"
+    }
+  },
+  {
+    "account_id": "pro_profile_P019",
+    "platform": "pro_profile",
+    "username": "dcahyani_51",
+    "bio": "Bekerja di PT Siber Aman Sentosa (Jakarta). Tertarik pada lari jarak jauh dan bersepeda akhir pekan.",
+    "city": "Jakarta",
+    "website": "",
+    "email": "",
+    "tags": [
+      "running"
+    ],
+    "public_pii": {
+      "full_name": "Dimas Cahyani",
+      "affiliation": "PT Siber Aman Sentosa"
+    }
+  },
+  {
+    "account_id": "pro_profile_P013",
+    "platform": "pro_profile",
+    "username": "nwibowo_69",
+    "bio": "Bekerja di Lab Rekayasa Sistem Dummy (Bekasi). Tertarik pada desain UI/UX dan tipografi minimalis.",
+    "city": "Bekasi",
+    "website": "",
+    "email": "",
+    "tags": [
+      "uiux"
+    ],
+    "public_pii": {
+      "full_name": "Nadia Wibowo",
+      "affiliation": "Lab Rekayasa Sistem Dummy"
+    }
+  },
+  {
+    "account_id": "pro_profile_P010",
+    "platform": "pro_profile",
+    "username": "kevin_setiawan",
+    "bio": "Profesional di PT Nusantara Digital Sintetis, berdomisili di Surabaya. Minat: lari jarak jauh dan bersepeda akhir pekan.",
+    "city": "Surabaya",
+    "website": "",
+    "email": "",
+    "tags": [
+      "running"
+    ],
+    "public_pii": {
+      "full_name": "Kevin Setiawan",
+      "affiliation": "PT Nusantara Digital Sintetis"
+    }
+  },
+  {
+    "account_id": "pro_profile_P021",
+    "platform": "pro_profile",
+    "username": "angin_utara981",
+    "bio": "Staf teknis di PT Nusantara Digital Sintetis.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {
+      "full_name": "Laras Puspita",
+      "affiliation": "PT Nusantara Digital Sintetis"
+    }
+  },
+  {
+    "account_id": "pro_profile_P006",
+    "platform": "pro_profile",
+    "username": "zahra_ramadhan",
+    "bio": "Profesional di Institut Teknologi Fiktif Barat, berdomisili di Surabaya. Minat: lari jarak jauh dan bersepeda akhir pekan.",
+    "city": "Surabaya",
+    "website": "",
+    "email": "",
+    "tags": [
+      "running"
+    ],
+    "public_pii": {
+      "full_name": "Zahra Ramadhan",
+      "affiliation": "Institut Teknologi Fiktif Barat"
+    }
+  },
+  {
+    "account_id": "pro_profile_DECOY_016",
+    "platform": "pro_profile",
+    "username": "bayu_puspita3",
+    "bio": "Pengguna biasa dari Surabaya, tertarik membaca artikel musik indie dan produksi audio rumahan.",
+    "city": "Surabaya",
+    "website": "https://decoy16.invalid",
+    "email": "user16@decoy.invalid",
+    "tags": [
+      "indiemusic"
+    ],
+    "public_pii": {
+      "city": "Surabaya"
+    }
+  },
+  {
+    "account_id": "pro_profile_P025",
+    "platform": "pro_profile",
+    "username": "delta_cipher835",
+    "bio": "Staf teknis di Studio Kode Merah Putih.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {
+      "full_name": "Raka Kusuma",
+      "affiliation": "Studio Kode Merah Putih"
+    }
+  },
+  {
+    "account_id": "pro_profile_P012",
+    "platform": "pro_profile",
+    "username": "thidayat_15",
+    "bio": "Bekerja di Universitas Simulasi Nusantara (Surabaya). Tertarik pada fotografi jalanan & kopi manual brew.",
+    "city": "Surabaya",
+    "website": "",
+    "email": "",
+    "tags": [
+      "streetphoto"
+    ],
+    "public_pii": {
+      "full_name": "Tiara Hidayat",
+      "affiliation": "Universitas Simulasi Nusantara"
+    }
+  },
+  {
+    "account_id": "pro_profile_P028",
+    "platform": "pro_profile",
+    "username": "teka_teki982",
+    "bio": "Staf teknis di Lab Rekayasa Sistem Dummy.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {
+      "full_name": "Raka Santoso",
+      "affiliation": "Lab Rekayasa Sistem Dummy"
+    }
+  },
+  {
+    "account_id": "pro_profile_P004",
+    "platform": "pro_profile",
+    "username": "reza_lestari",
+    "bio": "Profesional di PT Nusantara Digital Sintetis, berdomisili di Bekasi. Minat: lari jarak jauh dan bersepeda akhir pekan.",
+    "city": "Bekasi",
+    "website": "",
+    "email": "",
+    "tags": [
+      "running"
+    ],
+    "public_pii": {
+      "full_name": "Reza Lestari",
+      "affiliation": "PT Nusantara Digital Sintetis"
+    }
+  },
+  {
+    "account_id": "pro_profile_P005",
+    "platform": "pro_profile",
+    "username": "hendra_permata",
+    "bio": "Profesional di PT Nusantara Digital Sintetis, berdomisili di Jakarta. Minat: pengembangan backend Python & Linux.",
+    "city": "Jakarta",
+    "website": "",
+    "email": "",
+    "tags": [
+      "python"
+    ],
+    "public_pii": {
+      "full_name": "Hendra Permata",
+      "affiliation": "PT Nusantara Digital Sintetis"
+    }
+  },
+  {
+    "account_id": "pro_profile_P027",
+    "platform": "pro_profile",
+    "username": "bayangan_senja190",
+    "bio": "Staf teknis di CV Cipta Data Mandiri.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {
+      "full_name": "Intan Wibowo",
+      "affiliation": "CV Cipta Data Mandiri"
+    }
+  },
+  {
+    "account_id": "pro_profile_P030",
+    "platform": "pro_profile",
+    "username": "awan_kelabu563",
+    "bio": "Staf teknis di Koperasi Inovasi Awan Lokal.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {
+      "full_name": "Rafi Setiawan",
+      "affiliation": "Koperasi Inovasi Awan Lokal"
+    }
+  },
+  {
+    "account_id": "pro_profile_P015",
+    "platform": "pro_profile",
+    "username": "cnugroho_53",
+    "bio": "Bekerja di Universitas Simulasi Nusantara (Bandung). Tertarik pada desain UI/UX dan tipografi minimalis.",
+    "city": "Bandung",
+    "website": "",
+    "email": "",
+    "tags": [
+      "uiux"
+    ],
+    "public_pii": {
+      "full_name": "Citra Nugroho",
+      "affiliation": "Universitas Simulasi Nusantara"
+    }
+  },
+  {
+    "account_id": "pro_profile_P020",
+    "platform": "pro_profile",
+    "username": "butami_84",
+    "bio": "Bekerja di Universitas Simulasi Nusantara (Depok). Tertarik pada fotografi jalanan & kopi manual brew.",
+    "city": "Depok",
+    "website": "",
+    "email": "",
+    "tags": [
+      "streetphoto"
+    ],
+    "public_pii": {
+      "full_name": "Bagas Utami",
+      "affiliation": "Universitas Simulasi Nusantara"
+    }
+  },
+  {
+    "account_id": "pro_profile_P023",
+    "platform": "pro_profile",
+    "username": "jejak_pasir321",
+    "bio": "Staf teknis di Universitas Simulasi Nusantara.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {
+      "full_name": "Hendra Puspita",
+      "affiliation": "Universitas Simulasi Nusantara"
+    }
+  },
+  {
+    "account_id": "pro_profile_P026",
+    "platform": "pro_profile",
+    "username": "serigala_kota599",
+    "bio": "Staf teknis di PT Nusantara Digital Sintetis.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {
+      "full_name": "Aulia Ramadhan",
+      "affiliation": "PT Nusantara Digital Sintetis"
+    }
+  },
+  {
+    "account_id": "pro_profile_DECOY_004",
+    "platform": "pro_profile",
+    "username": "ilham_kusuma9",
+    "bio": "Pengguna biasa dari Depok, tertarik membaca artikel analisis data publik dan visualisasi.",
+    "city": "Depok",
+    "website": "https://decoy4.invalid",
+    "email": "user4@decoy.invalid",
+    "tags": [
+      "dataviz"
+    ],
+    "public_pii": {
+      "city": "Depok"
+    }
+  },
+  {
+    "account_id": "pro_profile_P016",
+    "platform": "pro_profile",
+    "username": "rlestari_55",
+    "bio": "Bekerja di Koperasi Inovasi Awan Lokal (Semarang). Tertarik pada fotografi jalanan & kopi manual brew.",
+    "city": "Semarang",
+    "website": "",
+    "email": "",
+    "tags": [
+      "streetphoto"
+    ],
+    "public_pii": {
+      "full_name": "Rafi Lestari",
+      "affiliation": "Koperasi Inovasi Awan Lokal"
+    }
+  },
+  {
+    "account_id": "pro_profile_P014",
+    "platform": "pro_profile",
+    "username": "bwibowo_39",
+    "bio": "Bekerja di Lab Rekayasa Sistem Dummy (Malang). Tertarik pada otomasi IoT dan robotika hobi.",
+    "city": "Malang",
+    "website": "",
+    "email": "",
+    "tags": [
+      "iot"
+    ],
+    "public_pii": {
+      "full_name": "Bayu Wibowo",
+      "affiliation": "Lab Rekayasa Sistem Dummy"
+    }
+  },
+  {
+    "account_id": "pro_profile_P024",
+    "platform": "pro_profile",
+    "username": "suara_hujan533",
+    "bio": "Staf teknis di Universitas Simulasi Nusantara.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {
+      "full_name": "Aulia Maharani",
+      "affiliation": "Universitas Simulasi Nusantara"
+    }
+  },
+  {
+    "account_id": "pro_profile_P008",
+    "platform": "pro_profile",
+    "username": "fajar_santoso",
+    "bio": "Profesional di Studio Kode Merah Putih, berdomisili di Yogyakarta. Minat: desain UI/UX dan tipografi minimalis.",
+    "city": "Yogyakarta",
+    "website": "",
+    "email": "",
+    "tags": [
+      "uiux"
+    ],
+    "public_pii": {
+      "full_name": "Fajar Santoso",
+      "affiliation": "Studio Kode Merah Putih"
+    }
+  },
+  {
+    "account_id": "pro_profile_P003",
+    "platform": "pro_profile",
+    "username": "putri_wibowo",
+    "bio": "Profesional di Koperasi Inovasi Awan Lokal, berdomisili di Malang. Minat: pengembangan backend Python & Linux.",
+    "city": "Malang",
+    "website": "",
+    "email": "",
+    "tags": [
+      "python"
+    ],
+    "public_pii": {
+      "full_name": "Putri Wibowo",
+      "affiliation": "Koperasi Inovasi Awan Lokal"
+    }
+  },
+  {
+    "account_id": "pro_profile_P007",
+    "platform": "pro_profile",
+    "username": "intan_maulana",
+    "bio": "Profesional di PT Nusantara Digital Sintetis, berdomisili di Semarang. Minat: analisis data publik dan visualisasi.",
+    "city": "Semarang",
+    "website": "",
+    "email": "",
+    "tags": [
+      "dataviz"
+    ],
+    "public_pii": {
+      "full_name": "Intan Maulana",
+      "affiliation": "PT Nusantara Digital Sintetis"
+    }
+  },
+  {
+    "account_id": "pro_profile_DECOY_020",
+    "platform": "pro_profile",
+    "username": "putri_saputra5",
+    "bio": "Pengguna biasa dari Semarang, tertarik membaca artikel lari jarak jauh dan bersepeda akhir pekan.",
+    "city": "Semarang",
+    "website": "https://decoy20.invalid",
+    "email": "user20@decoy.invalid",
+    "tags": [
+      "running"
+    ],
+    "public_pii": {
+      "city": "Semarang"
+    }
+  },
+  {
+    "account_id": "pro_profile_P001",
+    "platform": "pro_profile",
+    "username": "hendra_kusuma",
+    "bio": "Profesional di PT Nusantara Digital Sintetis, berdomisili di Bekasi. Minat: otomasi IoT dan robotika hobi.",
+    "city": "Bekasi",
+    "website": "",
+    "email": "",
+    "tags": [
+      "iot"
+    ],
+    "public_pii": {
+      "full_name": "Hendra Kusuma",
+      "affiliation": "PT Nusantara Digital Sintetis"
+    }
+  },
+  {
+    "account_id": "pro_profile_DECOY_008",
+    "platform": "pro_profile",
+    "username": "kevin_pratama5",
+    "bio": "Pengguna biasa dari Bandung, tertarik membaca artikel analisis data publik dan visualisasi.",
+    "city": "Bandung",
+    "website": "https://decoy8.invalid",
+    "email": "user8@decoy.invalid",
+    "tags": [
+      "dataviz"
+    ],
+    "public_pii": {
+      "city": "Bandung"
+    }
+  },
+  {
+    "account_id": "pro_profile_DECOY_012",
+    "platform": "pro_profile",
+    "username": "kevin_kusuma6",
+    "bio": "Pengguna biasa dari Bandung, tertarik membaca artikel lari jarak jauh dan bersepeda akhir pekan.",
+    "city": "Bandung",
+    "website": "https://decoy12.invalid",
+    "email": "user12@decoy.invalid",
+    "tags": [
+      "running"
+    ],
+    "public_pii": {
+      "city": "Bandung"
+    }
+  },
+  {
+    "account_id": "pro_profile_P018",
+    "platform": "pro_profile",
+    "username": "imaharani_15",
+    "bio": "Bekerja di Koperasi Inovasi Awan Lokal (Semarang). Tertarik pada pengembangan backend Python & Linux.",
+    "city": "Semarang",
+    "website": "",
+    "email": "",
+    "tags": [
+      "python"
+    ],
+    "public_pii": {
+      "full_name": "Ilham Maharani",
+      "affiliation": "Koperasi Inovasi Awan Lokal"
+    }
+  },
+  {
+    "account_id": "pro_profile_P022",
+    "platform": "pro_profile",
+    "username": "kertas_kosong577",
+    "bio": "Staf teknis di Studio Kode Merah Putih.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {
+      "full_name": "Reza Kusuma",
+      "affiliation": "Studio Kode Merah Putih"
+    }
+  },
+  {
+    "account_id": "pro_profile_P017",
+    "platform": "pro_profile",
+    "username": "bsaputra_25",
+    "bio": "Bekerja di PT Nusantara Digital Sintetis (Depok). Tertarik pada analisis data publik dan visualisasi.",
+    "city": "Depok",
+    "website": "",
+    "email": "",
+    "tags": [
+      "dataviz"
+    ],
+    "public_pii": {
+      "full_name": "Bagas Saputra",
+      "affiliation": "PT Nusantara Digital Sintetis"
+    }
+  }
+]

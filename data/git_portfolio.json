@@ -1,0 +1,527 @@
+[
+  {
+    "account_id": "git_portfolio_P029",
+    "platform": "git_portfolio",
+    "username": "awan_kelabu293",
+    "bio": "Kumpulan skrip latihan pemrograman dan eksperimen lokal.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {
+      "full_name": "Rafi Nugroho"
+    }
+  },
+  {
+    "account_id": "git_portfolio_P005",
+    "platform": "git_portfolio",
+    "username": "hendra_permata",
+    "bio": "Repositori proyek pengembangan backend Python & Linux | Jakarta | PT Nusantara Digital Sintetis.",
+    "city": "",
+    "website": "https://hendrapermata.example.test",
+    "email": "hendra.permata58@mail.example.test",
+    "tags": [
+      "python",
+      "linux"
+    ],
+    "public_pii": {
+      "full_name": "Hendra Permata"
+    }
+  },
+  {
+    "account_id": "git_portfolio_DECOY_015",
+    "platform": "git_portfolio",
+    "username": "nadia_kusuma7",
+    "bio": "Pengguna biasa dari Bandung, tertarik membaca artikel fotografi jalanan & kopi manual brew.",
+    "city": "Bandung",
+    "website": "https://decoy15.invalid",
+    "email": "user15@decoy.invalid",
+    "tags": [
+      "streetphoto"
+    ],
+    "public_pii": {
+      "city": "Bandung"
+    }
+  },
+  {
+    "account_id": "git_portfolio_DECOY_011",
+    "platform": "git_portfolio",
+    "username": "mela_permata8",
+    "bio": "Pengguna biasa dari Semarang, tertarik membaca artikel lari jarak jauh dan bersepeda akhir pekan.",
+    "city": "Semarang",
+    "website": "https://decoy11.invalid",
+    "email": "user11@decoy.invalid",
+    "tags": [
+      "running"
+    ],
+    "public_pii": {
+      "city": "Semarang"
+    }
+  },
+  {
+    "account_id": "git_portfolio_P002",
+    "platform": "git_portfolio",
+    "username": "dimas_fauzan",
+    "bio": "Repositori proyek otomasi IoT dan robotika hobi | Depok | PT Nusantara Digital Sintetis.",
+    "city": "",
+    "website": "https://dimasfauzan.example.test",
+    "email": "dimas.fauzan11@mail.example.test",
+    "tags": [
+      "iot",
+      "robotics"
+    ],
+    "public_pii": {
+      "full_name": "Dimas Fauzan"
+    }
+  },
+  {
+    "account_id": "git_portfolio_P023",
+    "platform": "git_portfolio",
+    "username": "jamur_hutan10",
+    "bio": "Kumpulan skrip latihan pemrograman dan eksperimen lokal.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {
+      "full_name": "Hendra Puspita"
+    }
+  },
+  {
+    "account_id": "git_portfolio_P004",
+    "platform": "git_portfolio",
+    "username": "reza_lestari",
+    "bio": "Repositori proyek lari jarak jauh dan bersepeda akhir pekan | Bekasi | PT Nusantara Digital Sintetis.",
+    "city": "",
+    "website": "https://rezalestari.example.test",
+    "email": "reza.lestari25@mail.example.test",
+    "tags": [
+      "running",
+      "cycling"
+    ],
+    "public_pii": {
+      "full_name": "Reza Lestari"
+    }
+  },
+  {
+    "account_id": "git_portfolio_P001",
+    "platform": "git_portfolio",
+    "username": "hendra_kusuma",
+    "bio": "Repositori proyek otomasi IoT dan robotika hobi | Bekasi | PT Nusantara Digital Sintetis.",
+    "city": "",
+    "website": "https://hendrakusuma.example.test",
+    "email": "hendra.kusuma22@mail.example.test",
+    "tags": [
+      "iot",
+      "robotics"
+    ],
+    "public_pii": {
+      "full_name": "Hendra Kusuma"
+    }
+  },
+  {
+    "account_id": "git_portfolio_P006",
+    "platform": "git_portfolio",
+    "username": "zahra_ramadhan",
+    "bio": "Repositori proyek lari jarak jauh dan bersepeda akhir pekan | Surabaya | Institut Teknologi Fiktif Barat.",
+    "city": "",
+    "website": "https://zahraramadhan.example.test",
+    "email": "zahra.ramadhan16@mail.example.test",
+    "tags": [
+      "running",
+      "cycling"
+    ],
+    "public_pii": {
+      "full_name": "Zahra Ramadhan"
+    }
+  },
+  {
+    "account_id": "git_portfolio_P007",
+    "platform": "git_portfolio",
+    "username": "intan_maulana",
+    "bio": "Repositori proyek analisis data publik dan visualisasi | Semarang | PT Nusantara Digital Sintetis.",
+    "city": "",
+    "website": "https://intanmaulana.example.test",
+    "email": "intan.maulana56@mail.example.test",
+    "tags": [
+      "dataviz",
+      "analytics"
+    ],
+    "public_pii": {
+      "full_name": "Intan Maulana"
+    }
+  },
+  {
+    "account_id": "git_portfolio_P021",
+    "platform": "git_portfolio",
+    "username": "suara_hujan81",
+    "bio": "Kumpulan skrip latihan pemrograman dan eksperimen lokal.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {
+      "full_name": "Laras Puspita"
+    }
+  },
+  {
+    "account_id": "git_portfolio_P017",
+    "platform": "git_portfolio",
+    "username": "bagas.saputra",
+    "bio": "Eksperimen kecil bidang analisis data publik dan visualisasi dari Depok.",
+    "city": "",
+    "website": "https://bagassaputra.example.test",
+    "email": "",
+    "tags": [
+      "dataviz",
+      "analytics"
+    ],
+    "public_pii": {
+      "full_name": "Bagas Saputra"
+    }
+  },
+  {
+    "account_id": "git_portfolio_DECOY_019",
+    "platform": "git_portfolio",
+    "username": "bayu_santoso7",
+    "bio": "Pengguna biasa dari Malang, tertarik membaca artikel analisis data publik dan visualisasi.",
+    "city": "Malang",
+    "website": "https://decoy19.invalid",
+    "email": "user19@decoy.invalid",
+    "tags": [
+      "dataviz"
+    ],
+    "public_pii": {
+      "city": "Malang"
+    }
+  },
+  {
+    "account_id": "git_portfolio_P027",
+    "platform": "git_portfolio",
+    "username": "silent_orbit234",
+    "bio": "Kumpulan skrip latihan pemrograman dan eksperimen lokal.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {
+      "full_name": "Intan Wibowo"
+    }
+  },
+  {
+    "account_id": "git_portfolio_P013",
+    "platform": "git_portfolio",
+    "username": "nadia.wibowo",
+    "bio": "Eksperimen kecil bidang desain UI/UX dan tipografi minimalis dari Bekasi.",
+    "city": "",
+    "website": "https://nadiawibowo.example.test",
+    "email": "",
+    "tags": [
+      "uiux",
+      "design"
+    ],
+    "public_pii": {
+      "full_name": "Nadia Wibowo"
+    }
+  },
+  {
+    "account_id": "git_portfolio_DECOY_003",
+    "platform": "git_portfolio",
+    "username": "hendra_lestari7",
+    "bio": "Pengguna biasa dari Yogyakarta, tertarik membaca artikel fotografi jalanan & kopi manual brew.",
+    "city": "Yogyakarta",
+    "website": "https://decoy3.invalid",
+    "email": "user3@decoy.invalid",
+    "tags": [
+      "streetphoto"
+    ],
+    "public_pii": {
+      "city": "Yogyakarta"
+    }
+  },
+  {
+    "account_id": "git_portfolio_P030",
+    "platform": "git_portfolio",
+    "username": "delta_cipher924",
+    "bio": "Kumpulan skrip latihan pemrograman dan eksperimen lokal.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {
+      "full_name": "Rafi Setiawan"
+    }
+  },
+  {
+    "account_id": "git_portfolio_P022",
+    "platform": "git_portfolio",
+    "username": "lampu_lorong312",
+    "bio": "Kumpulan skrip latihan pemrograman dan eksperimen lokal.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {
+      "full_name": "Reza Kusuma"
+    }
+  },
+  {
+    "account_id": "git_portfolio_P003",
+    "platform": "git_portfolio",
+    "username": "putri_wibowo",
+    "bio": "Repositori proyek pengembangan backend Python & Linux | Malang | Koperasi Inovasi Awan Lokal.",
+    "city": "",
+    "website": "https://putriwibowo.example.test",
+    "email": "putri.wibowo31@mail.example.test",
+    "tags": [
+      "python",
+      "linux"
+    ],
+    "public_pii": {
+      "full_name": "Putri Wibowo"
+    }
+  },
+  {
+    "account_id": "git_portfolio_P008",
+    "platform": "git_portfolio",
+    "username": "fajar_santoso",
+    "bio": "Repositori proyek desain UI/UX dan tipografi minimalis | Yogyakarta | Studio Kode Merah Putih.",
+    "city": "",
+    "website": "https://fajarsantoso.example.test",
+    "email": "fajar.santoso56@mail.example.test",
+    "tags": [
+      "uiux",
+      "design"
+    ],
+    "public_pii": {
+      "full_name": "Fajar Santoso"
+    }
+  },
+  {
+    "account_id": "git_portfolio_P011",
+    "platform": "git_portfolio",
+    "username": "intan.setiawan",
+    "bio": "Eksperimen kecil bidang lari jarak jauh dan bersepeda akhir pekan dari Malang.",
+    "city": "",
+    "website": "https://intansetiawan.example.test",
+    "email": "",
+    "tags": [
+      "running",
+      "cycling"
+    ],
+    "public_pii": {
+      "full_name": "Intan Setiawan"
+    }
+  },
+  {
+    "account_id": "git_portfolio_P009",
+    "platform": "git_portfolio",
+    "username": "hendra_maharani",
+    "bio": "Repositori proyek pengembangan backend Python & Linux | Depok | Lab Rekayasa Sistem Dummy.",
+    "city": "",
+    "website": "https://hendramaharani.example.test",
+    "email": "hendra.maharani31@mail.example.test",
+    "tags": [
+      "python",
+      "linux"
+    ],
+    "public_pii": {
+      "full_name": "Hendra Maharani"
+    }
+  },
+  {
+    "account_id": "git_portfolio_P019",
+    "platform": "git_portfolio",
+    "username": "dimas.cahyani",
+    "bio": "Eksperimen kecil bidang lari jarak jauh dan bersepeda akhir pekan dari Jakarta.",
+    "city": "",
+    "website": "https://dimascahyani.example.test",
+    "email": "",
+    "tags": [
+      "running",
+      "cycling"
+    ],
+    "public_pii": {
+      "full_name": "Dimas Cahyani"
+    }
+  },
+  {
+    "account_id": "git_portfolio_P024",
+    "platform": "git_portfolio",
+    "username": "serigala_kota228",
+    "bio": "Kumpulan skrip latihan pemrograman dan eksperimen lokal.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {
+      "full_name": "Aulia Maharani"
+    }
+  },
+  {
+    "account_id": "git_portfolio_P014",
+    "platform": "git_portfolio",
+    "username": "bayu.wibowo",
+    "bio": "Eksperimen kecil bidang otomasi IoT dan robotika hobi dari Malang.",
+    "city": "",
+    "website": "https://bayuwibowo.example.test",
+    "email": "",
+    "tags": [
+      "iot",
+      "robotics"
+    ],
+    "public_pii": {
+      "full_name": "Bayu Wibowo"
+    }
+  },
+  {
+    "account_id": "git_portfolio_P015",
+    "platform": "git_portfolio",
+    "username": "citra.nugroho",
+    "bio": "Eksperimen kecil bidang desain UI/UX dan tipografi minimalis dari Bandung.",
+    "city": "",
+    "website": "https://citranugroho.example.test",
+    "email": "",
+    "tags": [
+      "uiux",
+      "design"
+    ],
+    "public_pii": {
+      "full_name": "Citra Nugroho"
+    }
+  },
+  {
+    "account_id": "git_portfolio_P016",
+    "platform": "git_portfolio",
+    "username": "rafi.lestari",
+    "bio": "Eksperimen kecil bidang fotografi jalanan & kopi manual brew dari Semarang.",
+    "city": "",
+    "website": "https://rafilestari.example.test",
+    "email": "",
+    "tags": [
+      "streetphoto",
+      "kopi"
+    ],
+    "public_pii": {
+      "full_name": "Rafi Lestari"
+    }
+  },
+  {
+    "account_id": "git_portfolio_P025",
+    "platform": "git_portfolio",
+    "username": "neon_kestrel240",
+    "bio": "Kumpulan skrip latihan pemrograman dan eksperimen lokal.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {
+      "full_name": "Raka Kusuma"
+    }
+  },
+  {
+    "account_id": "git_portfolio_DECOY_007",
+    "platform": "git_portfolio",
+    "username": "citra_fauzan8",
+    "bio": "Pengguna biasa dari Bandung, tertarik membaca artikel lari jarak jauh dan bersepeda akhir pekan.",
+    "city": "Bandung",
+    "website": "https://decoy7.invalid",
+    "email": "user7@decoy.invalid",
+    "tags": [
+      "running"
+    ],
+    "public_pii": {
+      "city": "Bandung"
+    }
+  },
+  {
+    "account_id": "git_portfolio_P026",
+    "platform": "git_portfolio",
+    "username": "neon_kestrel654",
+    "bio": "Kumpulan skrip latihan pemrograman dan eksperimen lokal.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {
+      "full_name": "Aulia Ramadhan"
+    }
+  },
+  {
+    "account_id": "git_portfolio_P020",
+    "platform": "git_portfolio",
+    "username": "bagas.utami",
+    "bio": "Eksperimen kecil bidang fotografi jalanan & kopi manual brew dari Depok.",
+    "city": "",
+    "website": "https://bagasutami.example.test",
+    "email": "",
+    "tags": [
+      "streetphoto",
+      "kopi"
+    ],
+    "public_pii": {
+      "full_name": "Bagas Utami"
+    }
+  },
+  {
+    "account_id": "git_portfolio_P018",
+    "platform": "git_portfolio",
+    "username": "ilham.maharani",
+    "bio": "Eksperimen kecil bidang pengembangan backend Python & Linux dari Semarang.",
+    "city": "",
+    "website": "https://ilhammaharani.example.test",
+    "email": "",
+    "tags": [
+      "python",
+      "linux"
+    ],
+    "public_pii": {
+      "full_name": "Ilham Maharani"
+    }
+  },
+  {
+    "account_id": "git_portfolio_P012",
+    "platform": "git_portfolio",
+    "username": "tiara.hidayat",
+    "bio": "Eksperimen kecil bidang fotografi jalanan & kopi manual brew dari Surabaya.",
+    "city": "",
+    "website": "https://tiarahidayat.example.test",
+    "email": "",
+    "tags": [
+      "streetphoto",
+      "kopi"
+    ],
+    "public_pii": {
+      "full_name": "Tiara Hidayat"
+    }
+  },
+  {
+    "account_id": "git_portfolio_P028",
+    "platform": "git_portfolio",
+    "username": "jejak_pasir334",
+    "bio": "Kumpulan skrip latihan pemrograman dan eksperimen lokal.",
+    "city": "",
+    "website": "",
+    "email": "",
+    "tags": [],
+    "public_pii": {
+      "full_name": "Raka Santoso"
+    }
+  },
+  {
+    "account_id": "git_portfolio_P010",
+    "platform": "git_portfolio",
+    "username": "kevin_setiawan",
+    "bio": "Repositori proyek lari jarak jauh dan bersepeda akhir pekan | Surabaya | PT Nusantara Digital Sintetis.",
+    "city": "",
+    "website": "https://kevinsetiawan.example.test",
+    "email": "kevin.setiawan33@mail.example.test",
+    "tags": [
+      "running",
+      "cycling"
+    ],
+    "public_pii": {
+      "full_name": "Kevin Setiawan"
+    }
+  }
+]

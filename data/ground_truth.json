@@ -1,0 +1,1156 @@
+{
+  "personas": {
+    "P001": {
+      "scenario": "A_OPSEC_Buruk",
+      "true_pii": {
+        "full_name": "Hendra Kusuma",
+        "city": "Bekasi",
+        "affiliation": "PT Nusantara Digital Sintetis",
+        "contact_email": "hendra.kusuma22@mail.example.test"
+      },
+      "account_ids": [
+        "microblog_P001",
+        "forum_P001",
+        "git_portfolio_P001",
+        "pro_profile_P001"
+      ]
+    },
+    "P002": {
+      "scenario": "A_OPSEC_Buruk",
+      "true_pii": {
+        "full_name": "Dimas Fauzan",
+        "city": "Depok",
+        "affiliation": "PT Nusantara Digital Sintetis",
+        "contact_email": "dimas.fauzan11@mail.example.test"
+      },
+      "account_ids": [
+        "microblog_P002",
+        "forum_P002",
+        "git_portfolio_P002",
+        "pro_profile_P002"
+      ]
+    },
+    "P003": {
+      "scenario": "A_OPSEC_Buruk",
+      "true_pii": {
+        "full_name": "Putri Wibowo",
+        "city": "Malang",
+        "affiliation": "Koperasi Inovasi Awan Lokal",
+        "contact_email": "putri.wibowo31@mail.example.test"
+      },
+      "account_ids": [
+        "microblog_P003",
+        "forum_P003",
+        "git_portfolio_P003",
+        "pro_profile_P003"
+      ]
+    },
+    "P004": {
+      "scenario": "A_OPSEC_Buruk",
+      "true_pii": {
+        "full_name": "Reza Lestari",
+        "city": "Bekasi",
+        "affiliation": "PT Nusantara Digital Sintetis",
+        "contact_email": "reza.lestari25@mail.example.test"
+      },
+      "account_ids": [
+        "microblog_P004",
+        "forum_P004",
+        "git_portfolio_P004",
+        "pro_profile_P004"
+      ]
+    },
+    "P005": {
+      "scenario": "A_OPSEC_Buruk",
+      "true_pii": {
+        "full_name": "Hendra Permata",
+        "city": "Jakarta",
+        "affiliation": "PT Nusantara Digital Sintetis",
+        "contact_email": "hendra.permata58@mail.example.test"
+      },
+      "account_ids": [
+        "microblog_P005",
+        "forum_P005",
+        "git_portfolio_P005",
+        "pro_profile_P005"
+      ]
+    },
+    "P006": {
+      "scenario": "A_OPSEC_Buruk",
+      "true_pii": {
+        "full_name": "Zahra Ramadhan",
+        "city": "Surabaya",
+        "affiliation": "Institut Teknologi Fiktif Barat",
+        "contact_email": "zahra.ramadhan16@mail.example.test"
+      },
+      "account_ids": [
+        "microblog_P006",
+        "forum_P006",
+        "git_portfolio_P006",
+        "pro_profile_P006"
+      ]
+    },
+    "P007": {
+      "scenario": "A_OPSEC_Buruk",
+      "true_pii": {
+        "full_name": "Intan Maulana",
+        "city": "Semarang",
+        "affiliation": "PT Nusantara Digital Sintetis",
+        "contact_email": "intan.maulana56@mail.example.test"
+      },
+      "account_ids": [
+        "microblog_P007",
+        "forum_P007",
+        "git_portfolio_P007",
+        "pro_profile_P007"
+      ]
+    },
+    "P008": {
+      "scenario": "A_OPSEC_Buruk",
+      "true_pii": {
+        "full_name": "Fajar Santoso",
+        "city": "Yogyakarta",
+        "affiliation": "Studio Kode Merah Putih",
+        "contact_email": "fajar.santoso56@mail.example.test"
+      },
+      "account_ids": [
+        "microblog_P008",
+        "forum_P008",
+        "git_portfolio_P008",
+        "pro_profile_P008"
+      ]
+    },
+    "P009": {
+      "scenario": "A_OPSEC_Buruk",
+      "true_pii": {
+        "full_name": "Hendra Maharani",
+        "city": "Depok",
+        "affiliation": "Lab Rekayasa Sistem Dummy",
+        "contact_email": "hendra.maharani31@mail.example.test"
+      },
+      "account_ids": [
+        "microblog_P009",
+        "forum_P009",
+        "git_portfolio_P009",
+        "pro_profile_P009"
+      ]
+    },
+    "P010": {
+      "scenario": "A_OPSEC_Buruk",
+      "true_pii": {
+        "full_name": "Kevin Setiawan",
+        "city": "Surabaya",
+        "affiliation": "PT Nusantara Digital Sintetis",
+        "contact_email": "kevin.setiawan33@mail.example.test"
+      },
+      "account_ids": [
+        "microblog_P010",
+        "forum_P010",
+        "git_portfolio_P010",
+        "pro_profile_P010"
+      ]
+    },
+    "P011": {
+      "scenario": "B_OPSEC_Sedang",
+      "true_pii": {
+        "full_name": "Intan Setiawan",
+        "city": "Malang",
+        "affiliation": "Lab Rekayasa Sistem Dummy",
+        "contact_email": "intan.setiawan45@mail.example.test"
+      },
+      "account_ids": [
+        "microblog_P011",
+        "forum_P011",
+        "git_portfolio_P011",
+        "pro_profile_P011"
+      ]
+    },
+    "P012": {
+      "scenario": "B_OPSEC_Sedang",
+      "true_pii": {
+        "full_name": "Tiara Hidayat",
+        "city": "Surabaya",
+        "affiliation": "Universitas Simulasi Nusantara",
+        "contact_email": "tiara.hidayat15@mail.example.test"
+      },
+      "account_ids": [
+        "microblog_P012",
+        "forum_P012",
+        "git_portfolio_P012",
+        "pro_profile_P012"
+      ]
+    },
+    "P013": {
+      "scenario": "B_OPSEC_Sedang",
+      "true_pii": {
+        "full_name": "Nadia Wibowo",
+        "city": "Bekasi",
+        "affiliation": "Lab Rekayasa Sistem Dummy",
+        "contact_email": "nadia.wibowo69@mail.example.test"
+      },
+      "account_ids": [
+        "microblog_P013",
+        "forum_P013",
+        "git_portfolio_P013",
+        "pro_profile_P013"
+      ]
+    },
+    "P014": {
+      "scenario": "B_OPSEC_Sedang",
+      "true_pii": {
+        "full_name": "Bayu Wibowo",
+        "city": "Malang",
+        "affiliation": "Lab Rekayasa Sistem Dummy",
+        "contact_email": "bayu.wibowo39@mail.example.test"
+      },
+      "account_ids": [
+        "microblog_P014",
+        "forum_P014",
+        "git_portfolio_P014",
+        "pro_profile_P014"
+      ]
+    },
+    "P015": {
+      "scenario": "B_OPSEC_Sedang",
+      "true_pii": {
+        "full_name": "Citra Nugroho",
+        "city": "Bandung",
+        "affiliation": "Universitas Simulasi Nusantara",
+        "contact_email": "citra.nugroho53@mail.example.test"
+      },
+      "account_ids": [
+        "microblog_P015",
+        "forum_P015",
+        "git_portfolio_P015",
+        "pro_profile_P015"
+      ]
+    },
+    "P016": {
+      "scenario": "B_OPSEC_Sedang",
+      "true_pii": {
+        "full_name": "Rafi Lestari",
+        "city": "Semarang",
+        "affiliation": "Koperasi Inovasi Awan Lokal",
+        "contact_email": "rafi.lestari55@mail.example.test"
+      },
+      "account_ids": [
+        "microblog_P016",
+        "forum_P016",
+        "git_portfolio_P016",
+        "pro_profile_P016"
+      ]
+    },
+    "P017": {
+      "scenario": "B_OPSEC_Sedang",
+      "true_pii": {
+        "full_name": "Bagas Saputra",
+        "city": "Depok",
+        "affiliation": "PT Nusantara Digital Sintetis",
+        "contact_email": "bagas.saputra25@mail.example.test"
+      },
+      "account_ids": [
+        "microblog_P017",
+        "forum_P017",
+        "git_portfolio_P017",
+        "pro_profile_P017"
+      ]
+    },
+    "P018": {
+      "scenario": "B_OPSEC_Sedang",
+      "true_pii": {
+        "full_name": "Ilham Maharani",
+        "city": "Semarang",
+        "affiliation": "Koperasi Inovasi Awan Lokal",
+        "contact_email": "ilham.maharani15@mail.example.test"
+      },
+      "account_ids": [
+        "microblog_P018",
+        "forum_P018",
+        "git_portfolio_P018",
+        "pro_profile_P018"
+      ]
+    },
+    "P019": {
+      "scenario": "B_OPSEC_Sedang",
+      "true_pii": {
+        "full_name": "Dimas Cahyani",
+        "city": "Jakarta",
+        "affiliation": "PT Siber Aman Sentosa",
+        "contact_email": "dimas.cahyani51@mail.example.test"
+      },
+      "account_ids": [
+        "microblog_P019",
+        "forum_P019",
+        "git_portfolio_P019",
+        "pro_profile_P019"
+      ]
+    },
+    "P020": {
+      "scenario": "B_OPSEC_Sedang",
+      "true_pii": {
+        "full_name": "Bagas Utami",
+        "city": "Depok",
+        "affiliation": "Universitas Simulasi Nusantara",
+        "contact_email": "bagas.utami84@mail.example.test"
+      },
+      "account_ids": [
+        "microblog_P020",
+        "forum_P020",
+        "git_portfolio_P020",
+        "pro_profile_P020"
+      ]
+    },
+    "P021": {
+      "scenario": "C_OPSEC_Ketat",
+      "true_pii": {
+        "full_name": "Laras Puspita",
+        "city": "Yogyakarta",
+        "affiliation": "PT Nusantara Digital Sintetis",
+        "contact_email": "laras.puspita66@mail.example.test"
+      },
+      "account_ids": [
+        "microblog_P021",
+        "forum_P021",
+        "git_portfolio_P021",
+        "pro_profile_P021"
+      ]
+    },
+    "P022": {
+      "scenario": "C_OPSEC_Ketat",
+      "true_pii": {
+        "full_name": "Reza Kusuma",
+        "city": "Malang",
+        "affiliation": "Studio Kode Merah Putih",
+        "contact_email": "reza.kusuma49@mail.example.test"
+      },
+      "account_ids": [
+        "microblog_P022",
+        "forum_P022",
+        "git_portfolio_P022",
+        "pro_profile_P022"
+      ]
+    },
+    "P023": {
+      "scenario": "C_OPSEC_Ketat",
+      "true_pii": {
+        "full_name": "Hendra Puspita",
+        "city": "Surabaya",
+        "affiliation": "Universitas Simulasi Nusantara",
+        "contact_email": "hendra.puspita96@mail.example.test"
+      },
+      "account_ids": [
+        "microblog_P023",
+        "forum_P023",
+        "git_portfolio_P023",
+        "pro_profile_P023"
+      ]
+    },
+    "P024": {
+      "scenario": "C_OPSEC_Ketat",
+      "true_pii": {
+        "full_name": "Aulia Maharani",
+        "city": "Semarang",
+        "affiliation": "Universitas Simulasi Nusantara",
+        "contact_email": "aulia.maharani85@mail.example.test"
+      },
+      "account_ids": [
+        "microblog_P024",
+        "forum_P024",
+        "git_portfolio_P024",
+        "pro_profile_P024"
+      ]
+    },
+    "P025": {
+      "scenario": "C_OPSEC_Ketat",
+      "true_pii": {
+        "full_name": "Raka Kusuma",
+        "city": "Bekasi",
+        "affiliation": "Studio Kode Merah Putih",
+        "contact_email": "raka.kusuma47@mail.example.test"
+      },
+      "account_ids": [
+        "microblog_P025",
+        "forum_P025",
+        "git_portfolio_P025",
+        "pro_profile_P025"
+      ]
+    },
+    "P026": {
+      "scenario": "C_OPSEC_Ketat",
+      "true_pii": {
+        "full_name": "Aulia Ramadhan",
+        "city": "Yogyakarta",
+        "affiliation": "PT Nusantara Digital Sintetis",
+        "contact_email": "aulia.ramadhan16@mail.example.test"
+      },
+      "account_ids": [
+        "microblog_P026",
+        "forum_P026",
+        "git_portfolio_P026",
+        "pro_profile_P026"
+      ]
+    },
+    "P027": {
+      "scenario": "C_OPSEC_Ketat",
+      "true_pii": {
+        "full_name": "Intan Wibowo",
+        "city": "Yogyakarta",
+        "affiliation": "CV Cipta Data Mandiri",
+        "contact_email": "intan.wibowo62@mail.example.test"
+      },
+      "account_ids": [
+        "microblog_P027",
+        "forum_P027",
+        "git_portfolio_P027",
+        "pro_profile_P027"
+      ]
+    },
+    "P028": {
+      "scenario": "C_OPSEC_Ketat",
+      "true_pii": {
+        "full_name": "Raka Santoso",
+        "city": "Bekasi",
+        "affiliation": "Lab Rekayasa Sistem Dummy",
+        "contact_email": "raka.santoso26@mail.example.test"
+      },
+      "account_ids": [
+        "microblog_P028",
+        "forum_P028",
+        "git_portfolio_P028",
+        "pro_profile_P028"
+      ]
+    },
+    "P029": {
+      "scenario": "C_OPSEC_Ketat",
+      "true_pii": {
+        "full_name": "Rafi Nugroho",
+        "city": "Bekasi",
+        "affiliation": "CV Cipta Data Mandiri",
+        "contact_email": "rafi.nugroho31@mail.example.test"
+      },
+      "account_ids": [
+        "microblog_P029",
+        "forum_P029",
+        "git_portfolio_P029",
+        "pro_profile_P029"
+      ]
+    },
+    "P030": {
+      "scenario": "C_OPSEC_Ketat",
+      "true_pii": {
+        "full_name": "Rafi Setiawan",
+        "city": "Bekasi",
+        "affiliation": "Koperasi Inovasi Awan Lokal",
+        "contact_email": "rafi.setiawan67@mail.example.test"
+      },
+      "account_ids": [
+        "microblog_P030",
+        "forum_P030",
+        "git_portfolio_P030",
+        "pro_profile_P030"
+      ]
+    }
+  },
+  "accounts": {
+    "microblog_P001": {
+      "persona_id": "P001",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "microblog"
+    },
+    "forum_P001": {
+      "persona_id": "P001",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "forum"
+    },
+    "git_portfolio_P001": {
+      "persona_id": "P001",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_P001": {
+      "persona_id": "P001",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "pro_profile"
+    },
+    "microblog_P002": {
+      "persona_id": "P002",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "microblog"
+    },
+    "forum_P002": {
+      "persona_id": "P002",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "forum"
+    },
+    "git_portfolio_P002": {
+      "persona_id": "P002",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_P002": {
+      "persona_id": "P002",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "pro_profile"
+    },
+    "microblog_P003": {
+      "persona_id": "P003",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "microblog"
+    },
+    "forum_P003": {
+      "persona_id": "P003",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "forum"
+    },
+    "git_portfolio_P003": {
+      "persona_id": "P003",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_P003": {
+      "persona_id": "P003",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "pro_profile"
+    },
+    "microblog_P004": {
+      "persona_id": "P004",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "microblog"
+    },
+    "forum_P004": {
+      "persona_id": "P004",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "forum"
+    },
+    "git_portfolio_P004": {
+      "persona_id": "P004",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_P004": {
+      "persona_id": "P004",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "pro_profile"
+    },
+    "microblog_P005": {
+      "persona_id": "P005",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "microblog"
+    },
+    "forum_P005": {
+      "persona_id": "P005",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "forum"
+    },
+    "git_portfolio_P005": {
+      "persona_id": "P005",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_P005": {
+      "persona_id": "P005",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "pro_profile"
+    },
+    "microblog_P006": {
+      "persona_id": "P006",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "microblog"
+    },
+    "forum_P006": {
+      "persona_id": "P006",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "forum"
+    },
+    "git_portfolio_P006": {
+      "persona_id": "P006",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_P006": {
+      "persona_id": "P006",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "pro_profile"
+    },
+    "microblog_P007": {
+      "persona_id": "P007",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "microblog"
+    },
+    "forum_P007": {
+      "persona_id": "P007",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "forum"
+    },
+    "git_portfolio_P007": {
+      "persona_id": "P007",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_P007": {
+      "persona_id": "P007",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "pro_profile"
+    },
+    "microblog_P008": {
+      "persona_id": "P008",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "microblog"
+    },
+    "forum_P008": {
+      "persona_id": "P008",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "forum"
+    },
+    "git_portfolio_P008": {
+      "persona_id": "P008",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_P008": {
+      "persona_id": "P008",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "pro_profile"
+    },
+    "microblog_P009": {
+      "persona_id": "P009",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "microblog"
+    },
+    "forum_P009": {
+      "persona_id": "P009",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "forum"
+    },
+    "git_portfolio_P009": {
+      "persona_id": "P009",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_P009": {
+      "persona_id": "P009",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "pro_profile"
+    },
+    "microblog_P010": {
+      "persona_id": "P010",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "microblog"
+    },
+    "forum_P010": {
+      "persona_id": "P010",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "forum"
+    },
+    "git_portfolio_P010": {
+      "persona_id": "P010",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_P010": {
+      "persona_id": "P010",
+      "scenario": "A_OPSEC_Buruk",
+      "platform": "pro_profile"
+    },
+    "microblog_P011": {
+      "persona_id": "P011",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "microblog"
+    },
+    "forum_P011": {
+      "persona_id": "P011",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "forum"
+    },
+    "git_portfolio_P011": {
+      "persona_id": "P011",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_P011": {
+      "persona_id": "P011",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "pro_profile"
+    },
+    "microblog_P012": {
+      "persona_id": "P012",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "microblog"
+    },
+    "forum_P012": {
+      "persona_id": "P012",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "forum"
+    },
+    "git_portfolio_P012": {
+      "persona_id": "P012",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_P012": {
+      "persona_id": "P012",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "pro_profile"
+    },
+    "microblog_P013": {
+      "persona_id": "P013",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "microblog"
+    },
+    "forum_P013": {
+      "persona_id": "P013",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "forum"
+    },
+    "git_portfolio_P013": {
+      "persona_id": "P013",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_P013": {
+      "persona_id": "P013",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "pro_profile"
+    },
+    "microblog_P014": {
+      "persona_id": "P014",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "microblog"
+    },
+    "forum_P014": {
+      "persona_id": "P014",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "forum"
+    },
+    "git_portfolio_P014": {
+      "persona_id": "P014",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_P014": {
+      "persona_id": "P014",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "pro_profile"
+    },
+    "microblog_P015": {
+      "persona_id": "P015",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "microblog"
+    },
+    "forum_P015": {
+      "persona_id": "P015",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "forum"
+    },
+    "git_portfolio_P015": {
+      "persona_id": "P015",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_P015": {
+      "persona_id": "P015",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "pro_profile"
+    },
+    "microblog_P016": {
+      "persona_id": "P016",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "microblog"
+    },
+    "forum_P016": {
+      "persona_id": "P016",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "forum"
+    },
+    "git_portfolio_P016": {
+      "persona_id": "P016",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_P016": {
+      "persona_id": "P016",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "pro_profile"
+    },
+    "microblog_P017": {
+      "persona_id": "P017",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "microblog"
+    },
+    "forum_P017": {
+      "persona_id": "P017",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "forum"
+    },
+    "git_portfolio_P017": {
+      "persona_id": "P017",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_P017": {
+      "persona_id": "P017",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "pro_profile"
+    },
+    "microblog_P018": {
+      "persona_id": "P018",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "microblog"
+    },
+    "forum_P018": {
+      "persona_id": "P018",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "forum"
+    },
+    "git_portfolio_P018": {
+      "persona_id": "P018",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_P018": {
+      "persona_id": "P018",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "pro_profile"
+    },
+    "microblog_P019": {
+      "persona_id": "P019",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "microblog"
+    },
+    "forum_P019": {
+      "persona_id": "P019",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "forum"
+    },
+    "git_portfolio_P019": {
+      "persona_id": "P019",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_P019": {
+      "persona_id": "P019",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "pro_profile"
+    },
+    "microblog_P020": {
+      "persona_id": "P020",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "microblog"
+    },
+    "forum_P020": {
+      "persona_id": "P020",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "forum"
+    },
+    "git_portfolio_P020": {
+      "persona_id": "P020",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_P020": {
+      "persona_id": "P020",
+      "scenario": "B_OPSEC_Sedang",
+      "platform": "pro_profile"
+    },
+    "microblog_P021": {
+      "persona_id": "P021",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "microblog"
+    },
+    "forum_P021": {
+      "persona_id": "P021",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "forum"
+    },
+    "git_portfolio_P021": {
+      "persona_id": "P021",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_P021": {
+      "persona_id": "P021",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "pro_profile"
+    },
+    "microblog_P022": {
+      "persona_id": "P022",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "microblog"
+    },
+    "forum_P022": {
+      "persona_id": "P022",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "forum"
+    },
+    "git_portfolio_P022": {
+      "persona_id": "P022",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_P022": {
+      "persona_id": "P022",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "pro_profile"
+    },
+    "microblog_P023": {
+      "persona_id": "P023",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "microblog"
+    },
+    "forum_P023": {
+      "persona_id": "P023",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "forum"
+    },
+    "git_portfolio_P023": {
+      "persona_id": "P023",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_P023": {
+      "persona_id": "P023",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "pro_profile"
+    },
+    "microblog_P024": {
+      "persona_id": "P024",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "microblog"
+    },
+    "forum_P024": {
+      "persona_id": "P024",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "forum"
+    },
+    "git_portfolio_P024": {
+      "persona_id": "P024",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_P024": {
+      "persona_id": "P024",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "pro_profile"
+    },
+    "microblog_P025": {
+      "persona_id": "P025",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "microblog"
+    },
+    "forum_P025": {
+      "persona_id": "P025",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "forum"
+    },
+    "git_portfolio_P025": {
+      "persona_id": "P025",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_P025": {
+      "persona_id": "P025",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "pro_profile"
+    },
+    "microblog_P026": {
+      "persona_id": "P026",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "microblog"
+    },
+    "forum_P026": {
+      "persona_id": "P026",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "forum"
+    },
+    "git_portfolio_P026": {
+      "persona_id": "P026",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_P026": {
+      "persona_id": "P026",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "pro_profile"
+    },
+    "microblog_P027": {
+      "persona_id": "P027",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "microblog"
+    },
+    "forum_P027": {
+      "persona_id": "P027",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "forum"
+    },
+    "git_portfolio_P027": {
+      "persona_id": "P027",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_P027": {
+      "persona_id": "P027",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "pro_profile"
+    },
+    "microblog_P028": {
+      "persona_id": "P028",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "microblog"
+    },
+    "forum_P028": {
+      "persona_id": "P028",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "forum"
+    },
+    "git_portfolio_P028": {
+      "persona_id": "P028",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_P028": {
+      "persona_id": "P028",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "pro_profile"
+    },
+    "microblog_P029": {
+      "persona_id": "P029",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "microblog"
+    },
+    "forum_P029": {
+      "persona_id": "P029",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "forum"
+    },
+    "git_portfolio_P029": {
+      "persona_id": "P029",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_P029": {
+      "persona_id": "P029",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "pro_profile"
+    },
+    "microblog_P030": {
+      "persona_id": "P030",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "microblog"
+    },
+    "forum_P030": {
+      "persona_id": "P030",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "forum"
+    },
+    "git_portfolio_P030": {
+      "persona_id": "P030",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_P030": {
+      "persona_id": "P030",
+      "scenario": "C_OPSEC_Ketat",
+      "platform": "pro_profile"
+    },
+    "microblog_DECOY_001": {
+      "persona_id": "DECOY_001",
+      "scenario": "DECOY",
+      "platform": "microblog"
+    },
+    "forum_DECOY_002": {
+      "persona_id": "DECOY_002",
+      "scenario": "DECOY",
+      "platform": "forum"
+    },
+    "git_portfolio_DECOY_003": {
+      "persona_id": "DECOY_003",
+      "scenario": "DECOY",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_DECOY_004": {
+      "persona_id": "DECOY_004",
+      "scenario": "DECOY",
+      "platform": "pro_profile"
+    },
+    "microblog_DECOY_005": {
+      "persona_id": "DECOY_005",
+      "scenario": "DECOY",
+      "platform": "microblog"
+    },
+    "forum_DECOY_006": {
+      "persona_id": "DECOY_006",
+      "scenario": "DECOY",
+      "platform": "forum"
+    },
+    "git_portfolio_DECOY_007": {
+      "persona_id": "DECOY_007",
+      "scenario": "DECOY",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_DECOY_008": {
+      "persona_id": "DECOY_008",
+      "scenario": "DECOY",
+      "platform": "pro_profile"
+    },
+    "microblog_DECOY_009": {
+      "persona_id": "DECOY_009",
+      "scenario": "DECOY",
+      "platform": "microblog"
+    },
+    "forum_DECOY_010": {
+      "persona_id": "DECOY_010",
+      "scenario": "DECOY",
+      "platform": "forum"
+    },
+    "git_portfolio_DECOY_011": {
+      "persona_id": "DECOY_011",
+      "scenario": "DECOY",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_DECOY_012": {
+      "persona_id": "DECOY_012",
+      "scenario": "DECOY",
+      "platform": "pro_profile"
+    },
+    "microblog_DECOY_013": {
+      "persona_id": "DECOY_013",
+      "scenario": "DECOY",
+      "platform": "microblog"
+    },
+    "forum_DECOY_014": {
+      "persona_id": "DECOY_014",
+      "scenario": "DECOY",
+      "platform": "forum"
+    },
+    "git_portfolio_DECOY_015": {
+      "persona_id": "DECOY_015",
+      "scenario": "DECOY",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_DECOY_016": {
+      "persona_id": "DECOY_016",
+      "scenario": "DECOY",
+      "platform": "pro_profile"
+    },
+    "microblog_DECOY_017": {
+      "persona_id": "DECOY_017",
+      "scenario": "DECOY",
+      "platform": "microblog"
+    },
+    "forum_DECOY_018": {
+      "persona_id": "DECOY_018",
+      "scenario": "DECOY",
+      "platform": "forum"
+    },
+    "git_portfolio_DECOY_019": {
+      "persona_id": "DECOY_019",
+      "scenario": "DECOY",
+      "platform": "git_portfolio"
+    },
+    "pro_profile_DECOY_020": {
+      "persona_id": "DECOY_020",
+      "scenario": "DECOY",
+      "platform": "pro_profile"
+    }
+  }
+}

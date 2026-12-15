@@ -1,0 +1,59 @@
+services:
+  microblog:
+    build: .
+    command: python mock_server.py
+    environment:
+      - DATA_FILE=/app/data/microblog.json
+    volumes:
+      - ./data:/app/data:ro
+    networks:
+      - osint_isolated_net
+
+  forum:
+    build: .
+    command: python mock_server.py
+    environment:
+      - DATA_FILE=/app/data/forum.json
+    volumes:
+      - ./data:/app/data:ro
+    networks:
+      - osint_isolated_net
+
+  git_portfolio:
+    build: .
+    command: python mock_server.py
+    environment:
+      - DATA_FILE=/app/data/git_portfolio.json
+    volumes:
+      - ./data:/app/data:ro
+    networks:
+      - osint_isolated_net
+
+  pro_profile:
+    build: .
+    command: python mock_server.py
+    environment:
+      - DATA_FILE=/app/data/pro_profile.json
+    volumes:
+      - ./data:/app/data:ro
+    networks:
+      - osint_isolated_net
+
+  evaluator:
+    build: .
+    depends_on:
+      - microblog
+      - forum
+      - git_portfolio
+      - pro_profile
+    command: python evaluate_linkage.py --mode docker --threshold 0.55
+    volumes:
+      - ./data:/app/data:ro
+      - ./results:/app/results
+    networks:
+      - osint_isolated_net
+
+networks:
+  osint_isolated_net:
+    driver: bridge
+    internal: true
